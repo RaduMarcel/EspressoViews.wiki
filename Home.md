@@ -28,17 +28,7 @@ This tool is best suitable for use cases in which the data retrieval logic is ma
 
 In a nutshell, Espresso View merges the results of two or more SQL queries2 to one hierarchically structured result set as specified by the user and displays it graphically in a tree structure (comparable with a file folder structure), which you can manually expand and collapse:
 
-![](C:\Users\Radu\Desktop\EspressoViewImg\EspressoViewsImg1.JPG)
-
-
-
-
-
-
-
-
-
-
+![](https://github.com/RaduMarcel/EspressoViews-/blob/master/DocImg/EspressoViewsImg1.png)
 
 
 
