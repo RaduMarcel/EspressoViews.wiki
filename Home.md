@@ -1,4 +1,4 @@
-#  ******Welcome to the EspressoViews-Primer******
+# Introduction
 
 
 ### **What is this tool used for?**
@@ -45,13 +45,3 @@ The smallest unit or module is built around a single SQL query. A report is made
 The driving force to implement this report is in the first place the attempt to increase the human readability and usability of the data retrieved with SQL without reducing its complexity and/or the amount of information. 
 
 This tool is a dwarf standing on the shoulders of a RDBMS giant.
-
-
-
-Copyright (C)  2017  Radu-Marcel Dumitru.
-    Permission is granted to copy, distribute and/or modify this document
-    under the terms of the GNU Free Documentation License, Version 1.3
-    or any later version published by the Free Software Foundation;
-    with no Invariant Sections, no Front-Cover Texts, and no Back-Cover Texts.
-    A copy of the license is included in the section entitled "GNU
-Free Documentation License".
