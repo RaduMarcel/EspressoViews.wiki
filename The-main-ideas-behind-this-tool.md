@@ -1,4 +1,4 @@
-## Why do I need more than SQL to extract, view and show information? 
+### Why do I need more than SQL to extract, view and show information? 
 
 If you are in the privileged position to know the techniques of SQL and to have access to a database then you have already mighty instruments at hand and you don’t need anything else for most of the informational or investigates purposes. 
 A good SQL query provides an exhaustive and correct answer to a good question ideally in less than 30 seconds, and has an easy readable form which doesn’t exceed one page. 
