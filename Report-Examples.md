@@ -26,7 +26,8 @@ Below is the full report definition:
 <SQLQueryDefinition>
 	<SQLQueryLabel>Caribbean Countries</SQLQueryLabel> 
 	<SQLQuery>
-	select distinct Code as CountryCode, a.Name as CountryName, 		a.Population,GovernmentForm
+	select distinct Code as CountryCode, a.Name as CountryName, 
+        a.Population,GovernmentForm
 	from country a
 	where region='Caribbean' 
 	order by Population desc;
@@ -40,7 +41,8 @@ Below is the full report definition:
 	<SuperSQLQuery>Caribbean Countries</SuperSQLQuery>
 	<SQLQuery>
 	select 
-	distinct percentage, Code as CountryCode, a.Name as CountryName, 	a.Population, c.Language, GovernmentForm 
+	distinct percentage, Code as CountryCode, a.Name as CountryName,
+ 	a.Population, c.Language, GovernmentForm 
 	from country a,  countrylanguage c
 	where region='Caribbean' 
 	and percentage>0.00
@@ -56,7 +58,8 @@ Below is the full report definition:
 	<SQLQueryLabel>Caribbean Cities</SQLQueryLabel>
 	<SuperSQLQuery>Caribbean Countries</SuperSQLQuery>
 	<SQLQuery>
-	select ID, Name as CityName, CountryCode, District, Population from city a where 1=1
+	select ID, Name as CityName, CountryCode, District, Population 
+        from city a
 	</SQLQuery>
 	<ResultColumns>not: CountryCode,id</ResultColumns>
 </SQLQueryDefinition>
@@ -86,7 +89,8 @@ Below is the full report definition:
 <SQLQueryDefinition>
 	<SQLQueryLabel>Languages Spoken in the Caribbean</SQLQueryLabel>
 	<SQLQuery>
-	select Language, sum(Population) as Speakers from countrylanguage a,country b
+	select Language, sum(Population) as Speakers 
+        from countrylanguage a,country b
 	where a.percentage>0.00
 	and a.CountryCode =b.Code 
 	and b.region='Caribbean'
@@ -101,8 +105,8 @@ Below is the full report definition:
 	<SuperSQLQuery>Languages Spoken in the Caribbean</SuperSQLQuery>
 	<SQLQuery>
 	select 
-	distinct percentage, Code as CountryCode, a.Name as CountryName, a.Population, c.Language, 
-	GovernmentForm
+	distinct percentage, Code as CountryCode, a.Name as CountryName, 
+        a.Population, c.Language, GovernmentForm
 	from country a,  countrylanguage c
 	where region='Caribbean' 
 	and percentage>0.00
@@ -117,7 +121,8 @@ Below is the full report definition:
 	<SQLQueryLabel>Caribbean Cities</SQLQueryLabel>
 	<SuperSQLQuery>Caribbean Countries</SuperSQLQuery>
 	<SQLQuery>
-	select ID as CityID, Name as CityName, CountryCode, District, Population from city a where 1=1
+	select ID as CityID, Name as CityName, CountryCode, District, Population 
+        from city a
 	</SQLQuery>
 	<ResultColumns>not: CountryCode,CityID</ResultColumns>
 </SQLQueryDefinition>
