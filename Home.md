@@ -1,4 +1,4 @@
-# **Welcome to the EspressoViews - Primer!**
+# **Welcome to the EspressoViews - wiki!**
 
 ### Table of Contents
 
