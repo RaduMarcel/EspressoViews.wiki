@@ -10,9 +10,6 @@
 - [5. Retrieving the data and generating the report][DataRet]
 - [6. Report examples][Exampl]
 
-
-# FAQ
-
 [Introduction]: https://github.com/RaduMarcel/EspressoViews-/wiki/1.-Introduction
 [Ideas]: https://github.com/RaduMarcel/EspressoViews-/wiki/2.-The-main-ideas-behind-this-tool
 [ReportDef]: https://github.com/RaduMarcel/EspressoViews-/wiki/3.-Defining-an-EspressoViews-report
@@ -20,7 +17,7 @@
 [DataRet]: https://github.com/RaduMarcel/EspressoViews-/wiki/5.-Retrieving-the-data-and-generating-the-report
 [Exampl]: https://github.com/RaduMarcel/EspressoViews-/wiki/6.-Report-examples
 
-
+# FAQ
 Copyright (C)  2017  Radu-Marcel Dumitru.
     Permission is granted to copy, distribute and/or modify this document
     under the terms of the GNU Free Documentation License, Version 1.3
