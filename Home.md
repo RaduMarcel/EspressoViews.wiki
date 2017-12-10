@@ -1,6 +1,11 @@
 # **Welcome to the EspressoViews - wiki!**
 
-### Table of Contents
+## Table of Contents
+
+
+I start my morning with a cup of coffee and [The New York Times][NY Times].
+
+[ny times]: http://www.nytimes.com/
 
 
 Copyright (C)  2017  Radu-Marcel Dumitru.
