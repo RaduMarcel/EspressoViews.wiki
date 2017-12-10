@@ -3,11 +3,15 @@
 ## Table of Contents
 
 
-- [1.Introduction][Introduction]
-- [2.The main ideas behind this tool][Ideas]
+- [1. Introduction][Introduction]
+- [2. The main ideas behind this tool][Ideas]
+- [3. Defining an Espresso Views report][ReportDef]
+- [4. The XML report definition syntax][ReportSyntax]
+- [5. Retrieving the data and generating the report][DataRet]
+- [6. Report examples][Exampl]
 
 
-
+# FAQ
 
 [Introduction]: https://github.com/RaduMarcel/EspressoViews-/wiki/1.-Introduction
 [Ideas]: https://github.com/RaduMarcel/EspressoViews-/wiki/2.-The-main-ideas-behind-this-tool
