@@ -3,9 +3,18 @@
 ## Table of Contents
 
 
-I start my morning with a cup of coffee and [The New York Times][NY Times].
+- [1.Introduction][Introduction]
+- [2.The main ideas behind this tool][Ideas]
 
-[ny times]: http://www.nytimes.com/
+
+
+
+[Introduction]: https://github.com/RaduMarcel/EspressoViews-/wiki/1.-Introduction
+[Ideas]: https://github.com/RaduMarcel/EspressoViews-/wiki/2.-The-main-ideas-behind-this-tool
+[ReportDef]: https://github.com/RaduMarcel/EspressoViews-/wiki/3.-Defining-an-EspressoViews-report
+[ReportSyntax]: https://github.com/RaduMarcel/EspressoViews-/wiki/4.-The-XML-report-definition-syntax
+[DataRet]: https://github.com/RaduMarcel/EspressoViews-/wiki/5.-Retrieving-the-data-and-generating-the-report
+[Exampl]: https://github.com/RaduMarcel/EspressoViews-/wiki/6.-Report-examples
 
 
 Copyright (C)  2017  Radu-Marcel Dumitru.
