@@ -15,7 +15,7 @@
 [ReportDef]: https://github.com/RaduMarcel/EspressoViews-/wiki/3.-Defining-an-EspressoViews-report
 [ReportSyntax]: https://github.com/RaduMarcel/EspressoViews-/wiki/4.-The-XML-report-definition-syntax
 [DataRet]: https://github.com/RaduMarcel/EspressoViews/wiki/3.1.-Retrieving-the-data-and-generating-the-report
-[Exampl]: https://github.com/RaduMarcel/EspressoViews-/wiki/6.-Report-examples
+[Exampl]: https://github.com/RaduMarcel/EspressoViews-/wiki/5.-Report-examples
 
 # FAQ
 Copyright (C)  2017  Radu-Marcel Dumitru.
