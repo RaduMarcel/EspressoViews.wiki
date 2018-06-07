@@ -6,15 +6,15 @@
 - [1. Introduction][Introduction]
 - [2. The main ideas behind this tool][Ideas]
 - [3. Defining an Espresso Views report][ReportDef]
+- [ 3.1. Retrieving the data and generating the report][DataRet]
 - [4. The XML report definition syntax][ReportSyntax]
-- [5. Retrieving the data and generating the report][DataRet]
-- [6. Report examples][Exampl]
+- [5. Report examples][Exampl]
 
 [Introduction]: https://github.com/RaduMarcel/EspressoViews-/wiki/1.-Introduction
 [Ideas]: https://github.com/RaduMarcel/EspressoViews-/wiki/2.-The-main-ideas-behind-this-tool
 [ReportDef]: https://github.com/RaduMarcel/EspressoViews-/wiki/3.-Defining-an-EspressoViews-report
 [ReportSyntax]: https://github.com/RaduMarcel/EspressoViews-/wiki/4.-The-XML-report-definition-syntax
-[DataRet]: https://github.com/RaduMarcel/EspressoViews-/wiki/5.-Retrieving-the-data-and-generating-the-report
+[DataRet]: https://github.com/RaduMarcel/EspressoViews/wiki/3.1.-Retrieving-the-data-and-generating-the-report
 [Exampl]: https://github.com/RaduMarcel/EspressoViews-/wiki/6.-Report-examples
 
 # FAQ
