@@ -25,3 +25,7 @@ Copyright (C)  2017  Radu-Marcel Dumitru.
     with no Invariant Sections, no Front-Cover Texts, and no Back-Cover Texts.
     A copy of the license is included in the section entitled "GNU
 Free Documentation License".
+
+[Next Page->][ReportDef]
+
+[ReportDef]: https://github.com/RaduMarcel/EspressoViews/wiki/1.-Introduction
