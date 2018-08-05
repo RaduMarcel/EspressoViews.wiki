@@ -26,6 +26,6 @@ Copyright (C)  2017  Radu-Marcel Dumitru.
     A copy of the license is included in the section entitled "GNU
 Free Documentation License".
 
-[Next Page->][ReportDef]
+[Next Page->][Intro]
 
-[ReportDef]: https://github.com/RaduMarcel/EspressoViews/wiki/1.-Introduction
+[Intro]: https://github.com/RaduMarcel/EspressoViews/wiki/1.-Introduction
